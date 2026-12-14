@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d19">
+  <meta name="description" content="A quiet enchanted space for literary inspiration and daily affirmations.">
+  <title>Enchanted Pages — Midnight Dragon</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="brand-mark"><img src="dragon-crest.svg" alt="Midnight dragon crest"></div>
+    <div><p class="eyebrow">A LITTLE MAGIC, EVERY DAY</p><h1>Enchanted Pages</h1></div>
+    <button id="installBtn" class="icon-btn" hidden aria-label="Install app" title="Install app">＋</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-dragon" src="dragon-crest.svg" alt="A midnight dragon beneath a crescent moon"><p class="eyebrow">TODAY'S INSPIRATION</p>
+      <div class="ornament">✧ ───── ✧</div>
+      <p class="eyebrow content-label">FROM THE BOOKS</p>
+      <blockquote id="quoteText">“It is never too late to be what you might have been.”</blockquote>
+      <p id="quoteSource" class="source">— George Eliot, commonly attributed</p>
+      <div class="divider">✦</div>
+      <p class="eyebrow content-label">YOUR DAILY MAGIC</p>
+      <p id="affirmation" class="affirmation">I can begin again, and every small step is part of my becoming.</p>
+      <button id="anotherBtn" class="primary-btn">Reveal another passage <span>✧</span></button>
+      <button id="favouriteBtn" class="text-btn">♡ Save to favourites</button>
+    </section>
+
+    <section class="dragon-sanctuary" id="dragonSanctuary" data-stage="1" aria-labelledby="dragonStageTitle">
+      <div class="sanctuary-art" id="dragonAura">
+        <img src="dragon-crest.svg" alt="Your evolving Midnight Dragon" class="sanctuary-dragon">
+        <span class="dragon-spark spark-one" aria-hidden="true">✦</span>
+        <span class="dragon-spark spark-two" aria-hidden="true">✧</span>
+      </div>
+      <div class="sanctuary-copy">
+        <p class="eyebrow">YOUR COMPANION</p>
+        <h2 id="dragonStageTitle">The Hatchling</h2>
+        <p id="dragonStageText" class="muted">Every great story begins with a little spark. Your dragon is just beginning its journey.</p>
+        <div class="growth-meta"><span id="collectionCount">0 collected</span><span id="nextMilestone">5 to the next form</span></div>
+        <div class="growth-track" role="progressbar" aria-label="Dragon growth progress" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="growthProgress"><span id="growthFill"></span></div>
+        <p id="growthHint" class="growth-hint">Save favourite passages or add books to your library to help your dragon grow.</p>
+      </div>
+      <div class="milestone-row" aria-label="Dragon growth stages">
+        <span class="milestone active" title="The Hatchling">Ⅰ</span><span class="milestone" title="The Young Wyrm">Ⅱ</span><span class="milestone" title="The Moonlit Guardian">Ⅲ</span><span class="milestone" title="The Starbound Dragon">Ⅳ</span><span class="milestone" title="The Ancient Dragon">Ⅴ</span>
+      </div>
+    </section>
+
+    <nav class="tabs" aria-label="Main sections">
+      <button class="tab active" data-tab="today">Today</button>
+      <button class="tab" data-tab="favourites">Favourites <span id="favCount">0</span></button>
+      <button class="tab" data-tab="library">My library</button>
+    </nav>
+
+    <section id="todayPanel" class="panel">
+      <div class="section-heading"><div><p class="eyebrow">YOUR DAILY PRACTICE</p><h2>A moment for you</h2></div><span class="moon">☾</span></div>
+      <p class="muted">Let the words settle. Take a breath, read them slowly, and carry one thought with you.</p>
+      <div class="daily-note"><span>✧</span> Your daily passage changes each day. You can also explore another passage whenever you like.</div>
+    </section>
+
+    <section id="favouritesPanel" class="panel" hidden>
+      <div class="section-heading"><div><p class="eyebrow">KEPT CLOSE</p><h2>Your favourites</h2></div><span class="moon">♡</span></div>
+      <div id="favouritesList" class="quote-list"></div>
+    </section>
+
+    <section id="libraryPanel" class="panel" hidden>
+      <div class="section-heading"><div><p class="eyebrow">MAKE IT YOURS</p><h2>My quote library</h2></div><span class="moon">✧</span></div>
+      <p class="muted">Add passages from books you own or have permission to use. Your entries stay on this device.</p>
+      <form id="quoteForm" class="entry-form">
+        <label for="newQuote">Book passage</label>
+        <textarea id="newQuote" maxlength="500" required placeholder="Type or paste a passage..."></textarea>
+        <label for="newSource">Book and author</label>
+        <input id="newSource" maxlength="120" required placeholder="e.g. Title — Author">
+        <label for="newAffirmation">Your affirmation inspired by it</label>
+        <textarea id="newAffirmation" maxlength="300" placeholder="What would you like to remind yourself?"></textarea>
+        <button class="primary-btn" type="submit">Add to my library <span>✧</span></button>
+      </form>
+      <div id="myLibraryList" class="quote-list"></div>
+    </section>
+
+    <section class="settings">
+      <p class="eyebrow">YOUR SPACE</p>
+      <h2>Gentle reminders</h2>
+      <p class="muted">Allow notifications for a reminder while the app is open. Browser notifications cannot reliably be scheduled every day when this app is fully closed without a separate push-notification service.</p>
+      <button id="notifyBtn" class="secondary-btn">Enable notifications</button>
+      <p id="notifyStatus" class="tiny muted" aria-live="polite">Notifications are off.</p>
+    </section>
+  </main>
+  <footer>Made for quiet moments <span>✦</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
