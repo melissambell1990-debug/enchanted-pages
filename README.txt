@@ -1,19 +1,34 @@
-ENCHANTED PAGES — setup
+ENCHANTED PAGES — UPDATED STARTER
 
 This is an installable Progressive Web App (PWA).
 
 FILES
 - index.html: app screens and content
 - styles.css: dark enchanted visual design
-- app.js: daily passage, favourites, personal library and notification permission
-- manifest.json: install metadata
+- app.js: genuine sample book quotations, reflections, favourites, personal library and dragon growth
+- manifest.json: install metadata and app icon
 - sw.js: offline caching
-- dragon-crest.svg: original midnight-dragon emblem
+- dragon-crest.svg: original Midnight Dragon crest
+- dragon-hatchling.svg: original dragon hatchling artwork
 
-IMPORTANT
-- No extra email account is needed to use the app files.
-- The app stores favourites and personal library entries in this browser/device.
-- To install on Android, host these files on an HTTPS website, open that address in Chrome, then use the browser menu > Install app / Add to Home screen.
-- A PWA needs HTTPS (or localhost) for service workers and installation. ChatGPT does not host the app.
-- Notification support is limited: browser notifications can be requested, but dependable daily notifications while the app is fully closed require a push service/server.
-- The sample passages are provided as examples. One sample is a modern copyrighted title and is only a short illustrative excerpt; the app is designed so you can add passages you own or are permitted to use. For a public release, replace any sample passage you do not have rights to use.
+CONTENT
+- “From the Books” contains short quotations from public-domain works, with book and author credit and a brief context note.
+- “Your Daily Magic” contains original reflections written for the app; these are not attributed to the authors.
+- User-added library entries and favourites are stored in this browser/device.
+
+DRAGON
+- The hatchling artwork appears at the first stage.
+- Saving favourites and adding library entries increases the collection count and unlocks five named growth milestones. Later stages gain stronger scale and glow effects.
+
+INSTALL
+1. Upload all files to the root of your GitHub Pages repository, replacing files with the same names.
+2. Keep all files together in the repository root.
+3. Wait for GitHub Pages to publish.
+4. Open the site in Chrome on Android.
+5. Use Chrome menu > Install app (or Add to Home screen).
+
+NOTIFICATIONS
+The app can request browser notification permission, but dependable scheduled notifications while the app is fully closed require a separate push-notification service.
+
+DATA
+Favourites and personal library entries are saved locally in the browser on this device. They are not automatically synced to another device.

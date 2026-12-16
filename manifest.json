@@ -1,11 +1,18 @@
 {
-  "name": "Enchanted Pages \u2014 Midnight Dragon",
-  "short_name": "Midnight Dragon",
+  "name": "Enchanted Pages — Midnight Dragon",
+  "short_name": "Enchanted Pages",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#090d18",
   "theme_color": "#090d18",
-  "description": "A quiet enchanted space for literary inspiration and daily affirmations.",
-  "icons": []
+  "description": "A quiet enchanted space for genuine literary quotations and daily reflections.",
+  "icons": [
+    {
+      "src": "dragon-crest.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
