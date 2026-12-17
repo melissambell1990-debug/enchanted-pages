@@ -1,4 +1,4 @@
-const CACHE = "enchanted-pages-v3";
+const CACHE = "enchanted-pages-v4";
 const FILES = [
   "./",
   "./index.html",
@@ -6,7 +6,7 @@ const FILES = [
   "./app.js",
   "./manifest.json",
   "./dragon-crest.svg",
-  "./dragon-hatchling.svg"
+  "./dragon-hatchling.png"
 ];
 
 self.addEventListener("install", event => {
