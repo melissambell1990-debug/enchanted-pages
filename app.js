@@ -48,7 +48,7 @@ function dailyIndex() {
 }
 
 const dragonStages = [
-  { name: "The Hatchling", threshold: 0, next: 5, art: "dragon-hatchling.svg",
+  { name: "The Hatchling", threshold: 0, next: 5, art: "dragon-hatchling.png",
     description: "Every great story begins with a little spark. Your dragon is just beginning its journey." },
   { name: "The Young Wyrm", threshold: 5, next: 15, art: "dragon-crest.svg",
     description: "A curious young dragon has found its wings. New treasures are helping its magic awaken." },
