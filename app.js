@@ -47,17 +47,45 @@ function dailyIndex() {
   return n % allQuotes().length;
 }
 
+
 const dragonStages = [
-  { name: "The Hatchling", threshold: 0, next: 5, art: "dragon-hatchling.png",
-    description: "Every great story begins with a little spark. Your dragon is just beginning its journey." },
-  { name: "The Young Wyrm", threshold: 5, next: 15, art: "dragon-crest.svg",
-    description: "A curious young dragon has found its wings. New treasures are helping its magic awaken." },
-  { name: "The Moonlit Guardian", threshold: 15, next: 30, art: "dragon-crest.svg",
-    description: "Moonlight gathers around your guardian. It is growing wiser with every passage you treasure." },
-  { name: "The Starbound Dragon", threshold: 30, next: 50, art: "dragon-crest.svg",
-    description: "Constellations shimmer around your dragon. Your growing collection has awakened its star-bound magic." },
-  { name: "The Ancient Midnight Dragon", threshold: 50, next: null, art: "dragon-crest.svg",
-    description: "An ancient guardian has awakened. Your treasured collection has helped its magic reach its fullest form." }
+  {
+    name: "The Hatchling",
+    threshold: 0,
+    next: 5,
+    art: "dragon-hatchling.png",
+    description: "Every great story begins with a little spark. Your dragon is just beginning its journey."
+  },
+  {
+    name: "The Young Wyrm",
+    threshold: 5,
+    next: 15,
+    art: "dragon-young-wyrm.webp",
+    description: "Your young dragon has grown stronger, discovering its wings and the magic within."
+  },
+  {
+    name: "The Moonlit Guardian",
+    threshold: 15,
+    next: 30,
+    art: "dragon-moonlit-guardian.webp",
+    description: "Moonlight surrounds your guardian as its ancient magic awakens."
+  },
+  {
+    name: "The Starbound Dragon",
+    threshold: 30,
+    next: 50,
+    art: "dragon-starbound-dragon.webp",
+    description: "Your dragon now carries the magic of the stars and the strength of a true guardian."
+  },
+  {
+    name: "The Ancient Midnight Dragon",
+    threshold: 50,
+    next: null,
+    art: "dragon-ancient-midnight.webp",
+    description: "An ancient midnight dragon has awakened. Its magic has reached its fullest form."
+  }
+];
+
 ];
 
 function renderDragon() {
