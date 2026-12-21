@@ -86,8 +86,6 @@ const dragonStages = [
   }
 ];
 
-];
-
 function renderDragon() {
   const total = favourites.length + custom.length;
   const stageIndex = dragonStages.reduce((idx, stage, i) => total >= stage.threshold ? i : idx, 0);
