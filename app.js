@@ -53,7 +53,7 @@ const dragonStages = [
     name: "The Hatchling",
     threshold: 0,
     next: 5,
-    art: "dragon-hatchling.png",
+    art: "dragon-hatchling.svg",
     description: "Every great story begins with a little spark. Your dragon is just beginning its journey."
   },
   {
