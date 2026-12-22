@@ -1,5 +1,5 @@
 
-const CACHE = "enchanted-pages-v5";
+const CACHE = "enchanted-pages-v6";
 
 const FILES = [
   "./",
@@ -8,6 +8,7 @@ const FILES = [
   "./app.js",
   "./manifest.json",
   "./dragon-crest.svg",
+  "./dragon-hatchling.svg",
   "./dragon-hatchling.png",
   "./dragon-young-wyrm.webp",
   "./dragon-moonlit-guardian.webp",
